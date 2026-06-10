@@ -1,0 +1,14 @@
+# Alua — local env. Drop this in the project root as a file named exactly: .env
+# None of these are secret (EXPO_PUBLIC_* values ship in the web build anyway).
+# They just point the app at the live Alua backend.
+
+EXPO_PUBLIC_RECURSIV_BASE_URL=https://api.recursiv.io/api/v1
+EXPO_PUBLIC_RECURSIV_ORG_ID=019d8c90-8bde-72cd-b672-200dc16b284e
+EXPO_PUBLIC_RECURSIV_PROJECT_ID=019d8ce3-4a84-767a-9076-2828d7c8c000
+EXPO_PUBLIC_RECURSIV_AGENT_ID=b906697d-9617-4a02-b49a-1f7fd1bdfacf
+EXPO_PUBLIC_STRIPE_CONFIGURED=false
+
+
+git clone https://github.com/tmkrause16-alua/alua
+cd alua
+npm install
