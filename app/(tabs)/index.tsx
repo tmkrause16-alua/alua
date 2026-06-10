@@ -63,7 +63,7 @@ export default function HomeScreen() {
           <Text style={[s.brandMark, isWide && s.brandMarkLarge]}>ALUA</Text>
           <View style={s.heroLine} />
           <Text style={[s.heroTagline, isWide && s.heroTaglineLarge]}>Men's Breathwork & Surf Retreats</Text>
-          <Text style={s.heroSub}>Sri Lanka  ·  Indonesia  ·  Costa Rica</Text>
+          <Text style={s.heroSub}>Sri Lanka  ·  Portugal  ·  Costa Rica</Text>
         </View>
         <Cta title="Explore Retreats" onPress={() => router.push('/(tabs)/retreats')} style={{ marginTop: 48, alignSelf: 'center', zIndex: 1 }} />
         <Text style={[s.scrollHint, { zIndex: 1 }]}>↓</Text>
